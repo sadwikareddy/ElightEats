@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BiteBliss - Food Delivery | Hyderabad</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <nav class="navbar">
+            <div class="nav-brand">
+                <img src="https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=100&h=100&fit=crop&crop=face" alt="ElightEats Logo" class="logo-img">
+                <span class="logo-text">ElightEats</span>
+            </div>
+            
+            <div class="search-container">
+                <i class="fas fa-search search-icon"></i>
+                <input type="text" class="search-input" placeholder="Search restaurants, dishes...">
+            </div>
+            
+            <div class="nav-actions">
+                <button class="btn-login" id="loginBtn">Login</button>
+                <button class="btn-signup" id="signupBtn">Sign Up</button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">
+                Delicious Food<br>
+                <span>Delivered Hot!</span>
+            </h1>
+            <p class="hero-subtitle">Order from 50K+ restaurants in Hyderabad. 25 min delivery guaranteed!</p>
+            
+            <div class="hero-cta">
+                <div class="location-input">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <input type="text" placeholder="Hyderabad, Telangana" class="location-field">
+                </div>
+                <button class="btn-primary btn-find-food">Find Food Now</button>
+            </div>
+            
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <div class="stat-number">50K+</div>
+                    <div class="stat-label">Restaurants</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">2M+</div>
+                    <div class="stat-label">Customers</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">15<span>min</span></div>
+                    <div class="stat-label">Delivery</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories -->
+    <section class="categories" id="categories">
+        <div class="container">
+            <h2 class="section-title">Popular Categories</h2>
+            <div class="categories-grid">
+                <div class="category-card" data-category="pizza">
+                    <img src="pizza.jpg" alt="Pizza" class="category-img">
+                    <div class="category-overlay">
+                        <i class="fas fa-pizza-slice"></i>
+                        <h3>Pizza</h3>
+                        <span>1.2K stores</span>
+                    </div>
+                </div>
+                <div class="category-card" data-category="Starters">
+                    <img src="starters.jpg" alt="Starters" class="category-img">
+                    <div class="category-overlay">
+                        <i class="fas fa-drumstick-bite"></i>
+                        <h3>Starters</h3>
+                        <span>2.1K stores</span>
+                    </div>
+                </div>
+                <div class="category-card" data-category="burger">
+                    <img src="burger.png" alt="Burger" class="category-img">
+                    <div class="category-overlay">
+                        <i class="fas fa-hamburger"></i>
+                        <h3>Burgers</h3>
+                        <span>1.8K stores</span>
+                    </div>
+                </div>
+                <div class="category-card" data-category="dessert">
+                    <img src="Dessert.png" alt="Dessert" class="category-img">
+                    <div class="category-overlay">
+                        <i class="fas fa-ice-cream"></i>
+                        <h3>Desserts</h3>
+                        <span>900+ stores</span>
+                    </div>
+                </div>
+                <div class="category-card" data-category="biryani">
+                    <img src="biryani.jpg" alt="Biryani" class="category-img">
+                    <div class="category-overlay">
+                        <i class="fas fa-utensils"></i>
+                        <h3>Biryani</h3>
+                        <span>1.5K stores</span>
+                    </div>
+                </div>
+                <div class="category-card" data-category="drinks">
+                    <img src="drink.png" alt="Drinks" class="category-img">
+                    <div class="category-overlay">
+                        <i class="fas fa-coffee"></i>
+                        <h3>Drinks</h3>
+                        <span>2.5K stores</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Restaurants - ALL THREE CARDS SIDE BY SIDE -->
+    <section class="restaurants">
+        <div class="container">
+            <h2 class="section-title">Top Restaurants Near You</h2>
+            <div class="restaurants-grid">
+                <!-- Spicy Haven -->
+                <div class="restaurant-card">
+                    <div class="restaurant-img" style="background-image: url('spicy.jpg');">
+                        <div class="offer-badge">25% OFF</div>
+                    </div>
+                    <div class="restaurant-info">
+                        <div class="restaurant-header">
+                            <img src="heaven.png" alt="Spicy Haven" class="restaurant-logo">
+                            <div>
+                                <h3>Spicy Haven</h3>
+                                <div class="rating">
+                                    <i class="fas fa-star"></i>
+                                    <span>4.8 (2.3K)</span>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="restaurant-desc">Authentic spicy flavors • 20 min • ₹25 delivery</p>
+                        <div class="menu-preview">
+                            <div class="menu-item">
+                                <div>Chicken 65</div>
+                                <div class="price">₹199</div>
+                            </div>
+                            <div class="menu-item">
+                                <div>Mutton Biryani</div>
+                                <div class="price">₹249</div>
+                            </div>
+                        </div>
+                        <button class="btn-order">Order Now</button>
+                    </div>
+                </div>
+
+                <!-- Green Bowl -->
+                <div class="restaurant-card">
+                    <div class="restaurant-img" style="background-image: url('green.jpg');">
+                        <div class="offer-badge green">50% OFF</div>
+                    </div>
+                    <div class="restaurant-info">
+                        <div class="restaurant-header">
+                            <img src="bowl.jpg" alt="Green Bowl" class="restaurant-logo">
+                            <div>
+                                <h3>Green Bowl</h3>
+                                <div class="rating">
+                                    <i class="fas fa-star"></i>
+                                    <span>4.9 (1.8K)</span>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="restaurant-desc">Healthy bowls • 18 min • Free delivery</p>
+                        <div class="menu-preview">
+                            <div class="menu-item">
+                                <div>Quinoa Bowl</div>
+                                <div class="price">₹179</div>
+                            </div>
+                            <div class="menu-item">
+                                <div>Salad Combo</div>
+                                <div class="price">₹199</div>
+                            </div>
+                        </div>
+                        <button class="btn-order">Order Now</button>
+                    </div>
+                </div>
+
+                <!-- Royal Feast -->
+                <div class="restaurant-card">
+                    <div class="restaurant-img" style="background-image: url('feast.jpg');">
+                        <div class="offer-badge gold">NEW</div>
+                    </div>
+                    <div class="restaurant-info">
+                        <div class="restaurant-header">
+                            <img src="royal.jpg" alt="Royal Feast" class="restaurant-logo">
+                            <div>
+                                <h3>Royal Feast</h3>
+                                <div class="rating">
+                                    <i class="fas fa-star"></i>
+                                    <span>4.7 (3.2K)</span>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="restaurant-desc">Luxury dining • 22 min • ₹50 delivery</p>
+                        <div class="menu-preview">
+                            <div class="menu-item">
+                                <div>Tandoori Platter</div>
+                                <div class="price">₹399</div>
+                            </div>
+                            <div class="menu-item">
+                                <div>Nawabi Biryani</div>
+                                <div class="price">₹299</div>
+                            </div>
+                        </div>
+                        <button class="btn-order">Order Now</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-brand">
+                        <img src="https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=60&h=60&fit=crop" alt="ElightEats">
+                        <h3>ElightEats</h3>
+                    </div>
+                    <p>Fastest food delivery in Hyderabad. Your favorite food, delivered hot & fresh!</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#">Download App</a></li>
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>About</h4>
+                    <p>ElightEats connects you with 50K+ restaurants across Hyderabad with lightning-fast delivery.</p>
+                    <a href="#" class="learn-more">Learn More →</a>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <span>+91 98765 43210</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <span>hello@ElightEats.com</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Hyderabad, Telangana</span>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 ElightEats. All rights reserved. Made with ❤️ for Hyderabad foodies.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Login Modal -->
+    <div class="modal" id="loginModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Welcome Back</h2>
+                <button class="modal-close" id="closeLogin">&times;</button>
+            </div>
+            <form class="auth-form">
+                <div class="input-group">
+                    <i class="fas fa-phone"></i>
+                    <input type="tel" placeholder="+91 " required>
+                </div>
+                <button type="submit" class="btn-primary full-width">Continue with Phone</button>
+                <div class="auth-switch">
+                    New to ElightEats? <a href="#" id="switchToSignup">Sign up</a>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Signup Modal -->
+    <div class="modal" id="signupModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Join ElightEats</h2>
+                <button class="modal-close" id="closeSignup">&times;</button>
+            </div>
+            <form class="auth-form">
+                <div class="input-group">
+                    <i class="fas fa-user"></i>
+                    <input type="text" placeholder="Full Name" required>
+                </div>
+                <div class="input-group">
+                    <i class="fas fa-phone"></i>
+                    <input type="tel" placeholder="+91 " required>
+                </div>
+                <div class="input-group">
+                    <i class="fas fa-envelope"></i>
+                    <input type="email" placeholder="Email" required>
+                </div>
+                <button type="submit" class="btn-primary full-width">Create Account</button>
+                <div class="auth-switch">
+                    Have account? <a href="#" id="switchToLogin">Login</a>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
